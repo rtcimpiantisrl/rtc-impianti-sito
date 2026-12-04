@@ -1,173 +1,1798 @@
 <!doctype html>
-<html lang="it">
+<html lang="it" class="scroll-smooth">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="R.T.C. IMPIANTI S.R.L. - Installazione e manutenzione di impianti elettrici, domotici, idraulici, termici e sistemi di sicurezza.">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="R.T.C. Impianti S.r.l. progetta, installa e mantiene impianti elettrici, termoidraulici, di climatizzazione, fotovoltaici e antincendio per privati, aziende e industria ad Agrigento.">
+  <meta name="keywords" content="R.T.C. Impianti S.r.l., impianti elettrici, impianti termoidraulici, climatizzazione, fotovoltaico, antincendio, Agrigento">
   <meta name="theme-color" content="#123b5b">
-  <title>R.T.C. IMPIANTI S.R.L. | Impianti e soluzioni</title>
+  <title>R.T.C. Impianti S.r.l. — Installazione e manutenzione impianti</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
-    :root{--blue:#123b5b;--blue2:#1d5b83;--gold:#bd9650;--ink:#172532;--muted:#607080;--paper:#f5f7f9}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.6}
-    a{color:inherit}.wrap{width:min(1120px,92%);margin:auto}
-    header{background:#fff;position:sticky;top:0;z-index:5;box-shadow:0 2px 14px #102a3a12}
-    .nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:12px 0}
-    .brand img{width:205px;max-height:88px;object-fit:contain;display:block}
-    nav{display:flex;gap:20px;flex-wrap:wrap}nav a{text-decoration:none;font-weight:700;font-size:.94rem;color:var(--blue)}
-    .hero{background:linear-gradient(120deg,#0d304b,#1d5b83);color:#fff;padding:82px 0 76px}
-    .hero-grid{display:grid;grid-template-columns:1fr;align-items:center;gap:28px}
-    .hero h1{font-size:clamp(2.2rem,5vw,4rem);line-height:1.08;margin:0 0 18px}
-    .hero p{font-size:1.15rem;max-width:680px;color:#e5edf3}
-    .btn{display:inline-block;background:var(--gold);color:#152b3c;text-decoration:none;font-weight:800;padding:13px 20px;border-radius:7px;margin:12px 10px 0 0}
-    section{padding:68px 0}.soft{background:var(--paper)}.eyebrow{color:var(--gold);font-weight:800;text-transform:uppercase;letter-spacing:.12em;font-size:.8rem}
-    h2{color:var(--blue);font-size:clamp(1.8rem,3vw,2.5rem);line-height:1.15;margin:8px 0 14px}
-    .intro{max-width:760px;color:var(--muted)}
-    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:28px}
-    .card{background:#fff;padding:24px;border-radius:12px;box-shadow:0 8px 28px #102a3a0d;border:1px solid #e6ebef}
-    .card h3{margin:0 0 8px;color:var(--blue)}.card p{margin:0;color:var(--muted)}
-    .promo{border-top:4px solid var(--gold)}.promo .tag{font-size:.78rem;color:var(--blue2);font-weight:800;text-transform:uppercase}
-    .promo-img{width:100%;height:380px;object-fit:contain;background:#f5f7f9;border-radius:8px;margin-top:14px;display:block}
-    .gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:26px}
-    .work{width:100%;height:210px;border-radius:12px;overflow:hidden;border:1px solid #cbd8e1;background:#e7edf1}
-    .work img{width:100%;height:100%;object-fit:cover;display:block}
-    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:24px}
-    .contact-box{background:#fff;border-radius:12px;padding:26px;border:1px solid #e6ebef}
-    .contact-box p{margin:8px 0}.contact-box a{color:var(--blue2);font-weight:700}
-    footer{background:#0b263b;color:#d9e3eb;padding:28px 0;text-align:center;font-size:.9rem}
-    @media(max-width:760px){.promo-img{height:300px}.nav{align-items:flex-start;flex-direction:column}.brand img{width:175px}nav{gap:12px}.hero{padding:55px 0}.contact-grid{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
-    @media(max-width:480px){.cards{grid-template-columns:1fr}.gallery{grid-template-columns:1fr}section{padding:52px 0}}
-    .consult-box{background:#fff;border-radius:12px;padding:24px 26px;border:1px solid #e6ebef;border-left:4px solid var(--gold);margin-top:24px}.consult-box .tag{font-size:.78rem;color:var(--blue2);font-weight:800;text-transform:uppercase}.consult-box h3{margin:4px 0 6px;color:var(--blue)}.consult-box p{margin:0;color:var(--muted)}
+    :root {
+      --bg: #f6f4ef;
+      --surface: #ffffff;
+      --surface-soft: #eef2f5;
+      --ink: #122636;
+      --muted: #556777;
+      --navy: #123b5b;
+      --navy-deep: #0b263b;
+      --accent: #b88b3d;
+      --accent-soft: #f5ebd6;
+      --whatsapp: #1fa855;
+      --border: rgba(18, 59, 91, 0.13);
+      --glass-bg: rgba(255, 255, 255, 0.86);
+      --shadow-soft: 0 12px 32px rgba(18, 38, 54, 0.07);
+      --shadow-card: 0 18px 42px rgba(18, 38, 54, 0.08);
+      --shadow-btn: 0 10px 24px rgba(184, 139, 61, 0.28);
+      --font-heading: 'Cormorant Garamond', Georgia, serif;
+      --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: var(--font-body);
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; }
+
+    .container {
+      width: min(1280px, 92%);
+      margin-inline: auto;
+    }
+
+    .section-pad {
+      padding-block: 84px;
+    }
+
+    .section-surface {
+      background: var(--surface-soft);
+    }
+
+    .kicker {
+      margin: 0;
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .section-title {
+      margin: 12px 0 0;
+      font-family: var(--font-heading);
+      font-size: clamp(2.1rem, 4vw, 3.25rem);
+      font-weight: 700;
+      line-height: 1.08;
+      letter-spacing: -0.02em;
+      color: var(--navy);
+    }
+
+    .section-sub {
+      margin: 0;
+      max-width: 440px;
+      font-size: 0.98rem;
+      line-height: 1.7;
+      color: var(--muted);
+    }
+
+    .section-head {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+    @media (min-width: 768px) {
+      .section-head {
+        flex-direction: row;
+        align-items: flex-end;
+        justify-content: space-between;
+      }
+    }
+
+    .glass-panel {
+      background: var(--glass-bg);
+      border: 1px solid var(--border);
+      border-radius: 26px;
+      box-shadow: var(--shadow-card);
+      backdrop-filter: blur(12px);
+    }
+
+    .badge-pill {
+      display: inline-block;
+      padding: 6px 13px;
+      border-radius: 999px;
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      background: var(--accent-soft);
+      color: #7c5819;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 48px;
+      padding: 0 26px;
+      border-radius: 999px;
+      font-family: var(--font-body);
+      font-size: 0.92rem;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+      border: none;
+      transition: transform 0.2s ease, background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #ffffff;
+      box-shadow: var(--shadow-btn);
+    }
+    .btn-primary:hover { background: #9f752e; }
+
+    .btn-secondary {
+      background: #ffffff;
+      color: var(--navy);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-soft);
+    }
+    .btn-secondary:hover { border-color: var(--accent); background: #fcfbf8; }
+
+    .btn-block { width: 100%; }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding-block: 12px;
+    }
+    .brand-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+    }
+    .brand-logo {
+      height: 48px;
+      width: auto;
+      object-fit: contain;
+    }
+    .brand-name {
+      font-weight: 800;
+      font-size: 0.98rem;
+      letter-spacing: -0.01em;
+      color: var(--navy);
+    }
+
+    .nav-desktop {
+      display: none;
+      align-items: center;
+      gap: 20px;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--ink);
+    }
+    .nav-links a {
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+    .nav-links a:hover { color: var(--accent); }
+
+    .icon-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 40px;
+      height: 40px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: #ffffff;
+      color: var(--navy);
+      text-decoration: none;
+      font-size: 0.78rem;
+      font-weight: 800;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+    .icon-btn:hover { border-color: var(--accent); transform: translateY(-1px); }
+    .icon-btn.wa { color: var(--whatsapp); }
+
+    .nav-toggle {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 44px;
+      height: 44px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: #ffffff;
+      color: var(--navy);
+      font-size: 1.2rem;
+      cursor: pointer;
+    }
+
+    @media (min-width: 1024px) {
+      .nav-desktop { display: flex; }
+      .nav-toggle { display: none; }
+    }
+
+    /* Mobile Drawer */
+    .nav-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 80;
+      display: none;
+      flex-direction: column;
+      background: var(--bg);
+      overflow-y: auto;
+    }
+    .nav-overlay.is-open { display: flex; }
+    .nav-overlay-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 5%;
+      background: #ffffff;
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-overlay-body {
+      width: min(560px, 92%);
+      margin: 28px auto;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 28px;
+      padding: 24px;
+      box-shadow: var(--shadow-card);
+    }
+    .nav-overlay-list {
+      display: grid;
+      gap: 6px;
+      margin-top: 12px;
+    }
+    .nav-overlay-list a {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 10px;
+      border-bottom: 1px solid var(--border);
+      text-decoration: none;
+      font-family: var(--font-heading);
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--navy);
+    }
+    .nav-overlay-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-top: 20px;
+    }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      overflow: hidden;
+      padding: 56px 0 76px;
+      background:
+        radial-gradient(circle at 85% 18%, rgba(184, 139, 61, 0.14), transparent 42%),
+        radial-gradient(circle at 12% 75%, rgba(18, 59, 91, 0.09), transparent 46%),
+        var(--bg);
+    }
+    .hero-grid {
+      display: grid;
+      gap: 44px;
+      align-items: center;
+    }
+    @media (min-width: 1024px) {
+      .hero { padding: 72px 0 92px; }
+      .hero-grid { grid-template-columns: 1fr 1.05fr; gap: 56px; }
+    }
+    .hero h1 {
+      margin: 16px 0 0;
+      font-family: var(--font-heading);
+      font-size: clamp(2.6rem, 5vw, 4.2rem);
+      font-weight: 700;
+      line-height: 1.04;
+      letter-spacing: -0.03em;
+      color: var(--navy);
+    }
+    .hero-lead {
+      margin: 22px 0 0;
+      max-width: 580px;
+      font-size: 1.05rem;
+      line-height: 1.75;
+      color: var(--muted);
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 30px;
+    }
+    .hero-perks {
+      list-style: none;
+      padding: 0;
+      margin: 32px 0 0;
+      display: grid;
+      gap: 10px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--ink);
+    }
+    .hero-perks li {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .perk-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 999px;
+      background: var(--accent);
+      flex-shrink: 0;
+    }
+    .arch-frame {
+      width: 100%;
+      max-width: 540px;
+      aspect-ratio: 4 / 4.5;
+      margin-inline: auto;
+      border-radius: 260px 260px 32px 32px;
+      overflow: hidden;
+      border: 8px solid #ffffff;
+      box-shadow: var(--shadow-card);
+      background: #dce4ea;
+    }
+    .arch-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* Services */
+    .cards-3 {
+      display: grid;
+      gap: 24px;
+      margin-top: 44px;
+      grid-template-columns: 1fr;
+    }
+    @media (min-width: 640px) { .cards-3 { grid-template-columns: repeat(2, 1fr); } }
+    @media (min-width: 1024px) { .cards-3 { grid-template-columns: repeat(3, 1fr); } }
+
+    .service-card {
+      display: flex;
+      flex-direction: column;
+      padding: 22px;
+    }
+    .media-box {
+      overflow: hidden;
+      border-radius: 18px;
+      aspect-ratio: 4 / 3;
+      background: var(--surface-soft);
+      margin-bottom: 18px;
+    }
+    .media-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.45s ease;
+    }
+    .service-card:hover .media-box img { transform: scale(1.04); }
+    .service-card h3 {
+      margin: 14px 0 0;
+      font-family: var(--font-heading);
+      font-size: 1.65rem;
+      font-weight: 700;
+      color: var(--navy);
+    }
+    .card-desc {
+      margin: 10px 0 0;
+      font-size: 0.92rem;
+      line-height: 1.68;
+      color: var(--muted);
+    }
+    .service-list {
+      list-style: none;
+      padding: 0;
+      margin: 18px 0 22px;
+      display: grid;
+      gap: 8px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--ink);
+    }
+    .service-list li {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+    }
+    .check-icon {
+      width: 17px;
+      height: 17px;
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+    .service-link {
+      margin-top: auto;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.88rem;
+      font-weight: 800;
+      color: var(--navy);
+      text-decoration: none;
+    }
+    .service-link:hover { color: var(--accent); }
+
+    /* Works */
+    .work-card {
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .work-figure {
+      position: relative;
+      display: block;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      padding: 0;
+      border: 0;
+      background: var(--surface-soft);
+      cursor: pointer;
+      overflow: hidden;
+    }
+    .work-figure img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.45s ease;
+    }
+    .work-figure:hover img { transform: scale(1.04); }
+    .zoom-chip {
+      position: absolute;
+      right: 12px;
+      bottom: 12px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(11, 38, 59, 0.82);
+      color: #ffffff;
+      font-size: 0.74rem;
+      font-weight: 700;
+      backdrop-filter: blur(6px);
+    }
+    .work-body {
+      padding: 20px 22px 24px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+    .work-body h3 {
+      margin: 12px 0 0;
+      font-family: var(--font-heading);
+      font-size: 1.45rem;
+      font-weight: 700;
+      line-height: 1.2;
+      color: var(--navy);
+    }
+    .work-sub {
+      margin: 6px 0 0;
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .cta-banner {
+      margin-top: 40px;
+      padding: 26px 28px;
+      border-radius: 26px;
+      border: 1px solid var(--border);
+      background: #ffffff;
+      box-shadow: var(--shadow-soft);
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      align-items: flex-start;
+    }
+    @media (min-width: 640px) {
+      .cta-banner {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
+    }
+    .cta-banner p {
+      margin: 0;
+      max-width: 600px;
+      color: var(--muted);
+    }
+
+    /* Company & Why Us */
+    .split-grid {
+      display: grid;
+      gap: 44px;
+      align-items: center;
+    }
+    @media (min-width: 1024px) {
+      .split-grid { grid-template-columns: 0.85fr 1fr; gap: 56px; }
+      .split-grid-rev { grid-template-columns: 1fr 0.9fr; }
+    }
+    .arch-medium {
+      max-width: 440px;
+      aspect-ratio: 3 / 4;
+      border-radius: 220px 220px 28px 28px;
+    }
+    .details-grid {
+      display: grid;
+      gap: 14px;
+      margin-top: 28px;
+    }
+    @media (min-width: 640px) { .details-grid { grid-template-columns: 1fr 1fr; } }
+    .quiet-detail {
+      padding: 18px;
+      border-radius: 18px;
+      background: #ffffff;
+      border: 1px solid var(--border);
+    }
+    .quiet-detail span {
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      color: var(--accent);
+    }
+    .quiet-detail p {
+      margin: 8px 0 0;
+      font-size: 0.88rem;
+      line-height: 1.6;
+      color: var(--muted);
+    }
+
+    .features-stack {
+      display: grid;
+      gap: 14px;
+      margin-top: 28px;
+    }
+    .feature-row {
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+      padding: 18px;
+      border-radius: 18px;
+      background: #ffffff;
+      border: 1px solid var(--border);
+    }
+    .feature-badge {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      background: var(--accent-soft);
+      color: var(--navy);
+      font-weight: 800;
+      font-size: 0.85rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .feature-row h3 {
+      margin: 0;
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--navy);
+    }
+    .feature-row p {
+      margin: 5px 0 0;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    .feature-photo {
+      border-radius: 26px;
+      overflow: hidden;
+      border: 6px solid #ffffff;
+      box-shadow: var(--shadow-card);
+      aspect-ratio: 4 / 3;
+    }
+    .feature-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .stat-box {
+      max-width: 420px;
+      margin: 44px auto 0;
+      padding: 24px;
+      border-radius: 22px;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      text-align: center;
+      box-shadow: var(--shadow-soft);
+    }
+    .stat-val {
+      margin: 0;
+      font-family: var(--font-heading);
+      font-size: 2.6rem;
+      font-weight: 700;
+      color: var(--navy);
+      line-height: 1;
+    }
+    .stat-lbl {
+      margin: 8px 0 0;
+      font-size: 0.75rem;
+      font-weight: 800;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    /* Promotions */
+    .promos-grid {
+      display: grid;
+      gap: 24px;
+      margin-top: 44px;
+    }
+    @media (min-width: 768px) { .promos-grid { grid-template-columns: 1fr 1fr; } }
+    .promo-card {
+      padding: 26px;
+      display: flex;
+      flex-direction: column;
+    }
+    .promo-card h3 {
+      margin: 14px 0 0;
+      font-family: var(--font-heading);
+      font-size: 1.65rem;
+      font-weight: 700;
+      color: var(--navy);
+    }
+    .promo-price {
+      margin: 8px 0 0;
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--accent);
+    }
+    .promo-poster {
+      position: relative;
+      margin-top: 18px;
+      padding: 0;
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      overflow: hidden;
+      background: var(--surface-soft);
+      cursor: pointer;
+      aspect-ratio: 12 / 15;
+    }
+    .promo-poster img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      background: #ffffff;
+    }
+    .promo-note {
+      margin: 16px 0 0;
+      font-size: 0.9rem;
+      line-height: 1.68;
+      color: var(--muted);
+    }
+    .promo-action {
+      margin-top: auto;
+      padding-top: 22px;
+    }
+
+    /* Method */
+    .steps-grid {
+      display: grid;
+      gap: 20px;
+      margin-top: 44px;
+    }
+    @media (min-width: 640px) { .steps-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (min-width: 1024px) { .steps-grid { grid-template-columns: repeat(4, 1fr); } }
+    .step-card {
+      padding: 24px;
+      border-radius: 22px;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-soft);
+    }
+    .step-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 36px;
+      height: 36px;
+      border-radius: 999px;
+      background: var(--navy);
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 0.9rem;
+    }
+    .step-card h3 {
+      margin: 18px 0 0;
+      font-family: var(--font-heading);
+      font-size: 1.45rem;
+      font-weight: 700;
+      color: var(--navy);
+    }
+    .step-card p {
+      margin: 10px 0 0;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    /* Contacts */
+    .contact-grid {
+      display: grid;
+      gap: 36px;
+      align-items: start;
+    }
+    @media (min-width: 1024px) { .contact-grid { grid-template-columns: 0.9fr 1fr; gap: 52px; } }
+    .info-grid {
+      display: grid;
+      gap: 12px;
+      margin-top: 28px;
+    }
+    @media (min-width: 640px) { .info-grid { grid-template-columns: 1fr 1fr; } }
+    .info-card {
+      padding: 16px 18px;
+      border-radius: 18px;
+      background: #ffffff;
+      border: 1px solid var(--border);
+    }
+    .info-label {
+      margin: 0;
+      font-size: 0.7rem;
+      font-weight: 800;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--navy);
+    }
+    .info-val {
+      margin: 6px 0 0;
+      font-size: 0.9rem;
+      color: var(--muted);
+      word-break: break-word;
+    }
+    .info-val a {
+      text-decoration: none;
+      font-weight: 600;
+      color: var(--navy);
+    }
+    .info-val a:hover { color: var(--accent); }
+
+    .contact-form {
+      padding: 28px;
+    }
+    .form-grid {
+      display: grid;
+      gap: 18px;
+    }
+    @media (min-width: 640px) {
+      .form-grid { grid-template-columns: 1fr 1fr; }
+      .span-2 { grid-column: span 2; }
+    }
+    .field label {
+      display: block;
+      margin-bottom: 7px;
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--navy);
+    }
+    .input-ctrl, .select-ctrl, .textarea-ctrl {
+      width: 100%;
+      border: 1px solid var(--border);
+      background: #ffffff;
+      color: var(--ink);
+      font-family: var(--font-body);
+      font-size: 0.94rem;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .input-ctrl, .select-ctrl {
+      height: 48px;
+      padding: 0 18px;
+      border-radius: 999px;
+    }
+    .textarea-ctrl {
+      min-height: 126px;
+      padding: 14px 18px;
+      border-radius: 22px;
+      resize: vertical;
+    }
+    .input-ctrl:focus, .select-ctrl:focus, .textarea-ctrl:focus {
+      outline: none;
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(184, 139, 61, 0.16);
+    }
+    .checkbox-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 0.86rem;
+      color: var(--muted);
+      cursor: pointer;
+    }
+    .checkbox-row input {
+      margin-top: 4px;
+      width: 16px;
+      height: 16px;
+      accent-color: var(--accent);
+      flex-shrink: 0;
+    }
+    .form-submit {
+      margin-top: 22px;
+    }
+    .form-status {
+      margin: 14px 0 0;
+      font-size: 0.9rem;
+      font-weight: 600;
+      min-height: 20px;
+    }
+    .form-status.is-error { color: #b42318; }
+    .form-status.is-success { color: #0f766e; }
+
+    /* Footer */
+    .site-footer {
+      background: var(--navy-deep);
+      color: #e4ebf1;
+      padding: 56px 0 36px;
+    }
+    .footer-grid {
+      display: grid;
+      gap: 36px;
+    }
+    @media (min-width: 1024px) {
+      .footer-grid { grid-template-columns: 1.2fr 0.7fr 1fr; gap: 48px; }
+    }
+    .footer-logo {
+      height: 54px;
+      width: auto;
+      background: #ffffff;
+      padding: 6px 10px;
+      border-radius: 12px;
+    }
+    .footer-brand p {
+      margin: 14px 0 0;
+      max-width: 360px;
+      font-size: 0.9rem;
+      line-height: 1.7;
+      color: #c2d1de;
+    }
+    .footer-heading {
+      margin: 0;
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: #ffffff;
+    }
+    .footer-links {
+      display: grid;
+      gap: 8px;
+      margin-top: 14px;
+      font-size: 0.9rem;
+      color: #c2d1de;
+    }
+    .footer-links a {
+      text-decoration: none;
+    }
+    .footer-links a:hover { color: #ffffff; }
+    .footer-bottom {
+      margin-top: 36px;
+      padding-top: 20px;
+      border-top: 1px solid rgba(255, 255, 255, 0.14);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      align-items: center;
+      font-size: 0.8rem;
+      color: #a9bac8;
+    }
+    @media (min-width: 640px) {
+      .footer-bottom { flex-direction: row; justify-content: space-between; }
+    }
+    .footer-bottom p { margin: 0; }
+
+    .wa-float {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      z-index: 35;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0 18px;
+      height: 50px;
+      border-radius: 999px;
+      background: var(--whatsapp);
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 0.88rem;
+      text-decoration: none;
+      box-shadow: 0 12px 26px rgba(31, 168, 85, 0.36);
+      transition: transform 0.2s ease;
+    }
+    .wa-float:hover { transform: scale(1.04); }
+
+    /* Lightbox */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 95;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      background: rgba(8, 22, 34, 0.88);
+      backdrop-filter: blur(8px);
+    }
+    .lightbox.is-open { display: flex; }
+    .lightbox-close {
+      position: fixed;
+      top: 18px;
+      right: 18px;
+      width: 44px;
+      height: 44px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      background: rgba(255, 255, 255, 0.14);
+      color: #ffffff;
+      font-size: 1.2rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .lightbox-figure {
+      margin: 0;
+      max-width: min(920px, 94vw);
+      max-height: 88vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+    }
+    .lightbox-figure img {
+      max-width: 100%;
+      max-height: 76vh;
+      border-radius: 16px;
+      object-fit: contain;
+      background: #0d2538;
+    }
+    .lightbox-caption {
+      margin: 0;
+      color: #eef4f8;
+      font-size: 0.94rem;
+      text-align: center;
+    }
   </style>
 </head>
 <body>
-<header>
-  <div class="wrap nav">
-    <a class="brand" href="#inizio" aria-label="R.T.C. IMPIANTI">
-      <img src="data:image/jpeg;base64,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" alt="Logo R.T.C. IMPIANTI S.R.L.">
-    </a>
-    <nav aria-label="Navigazione principale">
-      <a href="#servizi">Servizi</a>
-      <a href="#promozioni">Promozioni</a>
-      <a href="#lavori">Lavori eseguiti</a>
-      <a href="#contatti">Contatti</a>
-    </nav>
-  </div>
-</header>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="#top" class="brand-link" aria-label="R.T.C. Impianti S.r.l. — Home">
+        <img src="https://files.cdn-files-a.com/uploads/12755165/400_6b12d6bb888a9.jpg" alt="R.T.C. Impianti S.r.l." class="brand-logo">
+        <span class="brand-name">R.T.C. IMPIANTI S.R.L.</span>
+      </a>
 
-<main>
-  <section class="hero" id="inizio">
-    <div class="wrap hero-grid">
+      <div class="nav-desktop">
+        <nav class="nav-links" aria-label="Navigazione principale">
+          <a href="#top">Home</a>
+          <a href="#servizi">Servizi</a>
+          <a href="#lavori">Lavori</a>
+          <a href="#azienda">Azienda</a>
+          <a href="#promozioni">Promozioni</a>
+          <a href="#contatti">Contatti</a>
+        </nav>
+        <a href="https://www.instagram.com/RTCIMPIANTISRL/" target="_blank" rel="noopener" class="icon-btn" aria-label="Vai al profilo Instagram di R.T.C. Impianti">IG</a>
+        <a href="https://wa.me/393208404582" target="_blank" rel="noopener" class="icon-btn wa" aria-label="Scrivici su WhatsApp">WA</a>
+        <a href="#contatti" class="btn btn-primary">Preventivo gratuito</a>
+      </div>
+
+      <button type="button" id="navOpenButton" class="nav-toggle" aria-label="Apri il menu" aria-expanded="false" aria-controls="navOverlay">
+        &#9776;
+      </button>
+    </div>
+
+    <div id="navOverlay" class="nav-overlay" aria-hidden="true">
+      <div class="nav-overlay-top">
+        <a href="#top" class="brand-link nav-close-link" aria-label="R.T.C. Impianti S.r.l. — Home">
+          <img src="https://files.cdn-files-a.com/uploads/12755165/400_6b12d6bb888a9.jpg" alt="R.T.C. Impianti S.r.l." class="brand-logo">
+        </a>
+        <button type="button" id="navCloseButton" class="nav-toggle" aria-label="Chiudi il menu">&times;</button>
+      </div>
+      <div class="nav-overlay-body">
+        <p class="kicker">Menu</p>
+        <nav class="nav-overlay-list" aria-label="Navigazione mobile">
+          <a href="#top" class="nav-close-link"><span>Home</span><span>&rsaquo;</span></a>
+          <a href="#servizi" class="nav-close-link"><span>Servizi</span><span>&rsaquo;</span></a>
+          <a href="#lavori" class="nav-close-link"><span>Lavori eseguiti</span><span>&rsaquo;</span></a>
+          <a href="#azienda" class="nav-close-link"><span>Azienda</span><span>&rsaquo;</span></a>
+          <a href="#perche" class="nav-close-link"><span>Perché noi</span><span>&rsaquo;</span></a>
+          <a href="#promozioni" class="nav-close-link"><span>Promozioni</span><span>&rsaquo;</span></a>
+          <a href="#metodo" class="nav-close-link"><span>Come lavoriamo</span><span>&rsaquo;</span></a>
+          <a href="#contatti" class="nav-close-link"><span>Contatti</span><span>&rsaquo;</span></a>
+        </nav>
+        <div class="nav-overlay-actions">
+          <a href="https://www.instagram.com/RTCIMPIANTISRL/" target="_blank" rel="noopener" class="btn btn-secondary">Instagram</a>
+          <a href="https://wa.me/393208404582" target="_blank" rel="noopener" class="btn btn-primary">WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="kicker">Impianti civili e industriali</p>
+          <h1>Impianti progettati, installati e mantenuti a regola d'arte.</h1>
+          <p class="hero-lead">R.T.C. Impianti S.r.l. realizza impianti elettrici, termoidraulici, di climatizzazione e fotovoltaici per abitazioni, uffici e capannoni industriali. Un unico referente, dalla progettazione alla manutenzione programmata.</p>
+          <div class="hero-actions">
+            <a href="#contatti" class="btn btn-primary">Richiedi un preventivo</a>
+            <a href="#servizi" class="btn btn-secondary">Scopri i servizi</a>
+          </div>
+          <ul class="hero-perks">
+            <li><span class="perk-dot" aria-hidden="true"></span><span>Impianti certificati a norma di legge</span></li>
+            <li><span class="perk-dot" aria-hidden="true"></span><span>Pronto intervento entro 24 ore</span></li>
+            <li><span class="perk-dot" aria-hidden="true"></span><span>Preventivo dettagliato e gratuito</span></li>
+          </ul>
+        </div>
+        <div>
+          <div class="arch-frame">
+            <img src="https://files.cdn-files-a.com/admin/system_photos_stock/normal_6964772b3b163.jpg?ratio=16:9&format=avif" alt="Tecnico e impianti R.T.C. Impianti S.r.l.">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Servizi -->
+    <section id="servizi" class="section-pad">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="kicker">I nostri servizi</p>
+            <h2 class="section-title">Un'unica squadra per ogni impianto della tua proprietà.</h2>
+          </div>
+          <p class="section-sub">Dalla singola presa elettrica all'impianto completo di un capannone: progettiamo, installiamo e collaudiamo con materiali selezionati e personale abilitato.</p>
+        </div>
+
+        <div class="cards-3">
+        <article class="service-card glass-panel">
+          <div class="media-box">
+            <img src="https://files.cdn-files-a.com/admin/system_photos_stock/800_697411f4a3d69.jpg" alt="Impianti elettrici" loading="lazy">
+          </div>
+          <div class="card-top">
+            <span class="badge-pill">Elettrico</span>
+          </div>
+          <h3>Impianti elettrici</h3>
+          <p class="card-desc">Progettazione e posa di impianti elettrici civili e industriali, dal quadro generale alle linee di distribuzione, con dichiarazione di conformità.</p>
+          <ul class="service-list">
+            <li><svg class="check-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4.5 10.5L8.2 14.2L15.5 6.2" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Quadri elettrici e distribuzione</span></li>
+            <li><svg class="check-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4.5 10.5L8.2 14.2L15.5 6.2" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Messa a terra e protezioni</span></li>
+            <li><svg class="check-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4.5 10.5L8.2 14.2L15.5 6.2" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Adeguamento di impianti esistenti</span></li>
+          </ul>
+          <a href="#contatti" data-service="Impianti elettrici" class="service-link">Richiedi informazioni <span aria-hidden="true">&rarr;</span></a>
+        </article>
+        <article class="service-card glass-panel">
+          <div class="media-box">
+            <img src="https://files.cdn-files-a.com/admin/system_photos_stock/800_6979ac8610117.jpg" alt="Impianti termoidraulici" loading="lazy">
+          </div>
+          <div class="card-top">
+            <span class="badge-pill">Termoidraulico</span>
+          </div>
+          <h3>Impianti termoidraulici</h3>
+          <p class="card-desc">Riscaldamento, acqua sanitaria e pompe di calore: impianti efficienti, silenziosi e dimensionati sull'edificio.</p>
+          <ul class="service-list">
+            <li><svg class="check-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4.5 10.5L8.2 14.2L15.5 6.2" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Caldaie e pompe di calore</span></li>
+            <li><svg class="check-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4.5 10.5L8.2 14.2L15.5 6.2" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Impianti idrosanitari</span></li>
+            <li><svg class="check-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4.5 10.5L8.2 14.2L15.5 6.2" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Riscaldamento a pavimento</span></li>
+          </ul>
+          <a href="#contatti" data-service="Impianti termoidraulici" class="service-link">Richiedi informazioni <span aria-hidden="true">&rarr;</span></a>
+        </article>
+        <article class="service-card glass-panel">
+          <div class="media-box">
+            <img src="https://files.cdn-files-a.com/admin/system_photos_stock/800_6af412c3ddd01.jpg" alt="Climatizzazione e ventilazione" loading="lazy">
+          </div>
+          <div class="card-top">
+            <span class="badge-pill">Climatizzazione</span>
+          </div>
+          <h3>Climatizzazione e ventilazione</h3>
+          <p class="card-desc">Climatizzazione estiva, ricambio d'aria e deumidifica per abitazioni, uffici, negozi e sale riunioni.</p>
+          <ul class="service-list">
+            <li><svg class="check-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4.5 10.5L8.2 14.2L15.5 6.2" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Split e sistemi canalizzati</span></li>
+            <li><svg class="check-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4.5 10.5L8.2 14.2L15.5 6.2" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Sistemi VRF per uffici</span></li>
+            <li><svg class="check-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4.5 10.5L8.2 14.2L15.5 6.2" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Ricambio d'aria controllato</span></li>
+          </ul>
+          <a href="#contatti" data-service="Climatizzazione e ventilazione" class="service-link">Richiedi informazioni <span aria-hidden="true">&rarr;</span></a>
+        </article>
+        <article class="service-card glass-panel">
+          <div class="media-box">
+            <img src="https://files.cdn-files-a.com/admin/system_photos_stock/800_6af3095861788.jpg" alt="Impianti fotovoltaici" loading="lazy">
+          </div>
+          <div class="card-top">
+            <span class="badge-pill">Fotovoltaico</span>
+          </div>
+          <h3>Impianti fotovoltaici</h3>
+          <p class="card-desc">Autoconsumo, accumulo e ricarica: riduci i consumi e valorizza la tua proprietà con un impianto su misura.</p>
+          <ul class="service-list">
+            <li><svg class="check-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4.5 10.5L8.2 14.2L15.5 6.2" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Fotovoltaico residenziale</span></li>
+            <li><svg class="check-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4.5 10.5L8.2 14.2L15.5 6.2" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Sistemi di accumulo</span></li>
+            <li><svg class="check-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4.5 10.5L8.2 14.2L15.5 6.2" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Colonnine di ricarica</span></li>
+          </ul>
+          <a href="#contatti" data-service="Impianti fotovoltaici" class="service-link">Richiedi informazioni <span aria-hidden="true">&rarr;</span></a>
+        </article>
+        <article class="service-card glass-panel">
+          <div class="media-box">
+            <img src="https://files.cdn-files-a.com/admin/system_photos_stock/800_697389fbdf140.jpg" alt="Impianti antincendio" loading="lazy">
+          </div>
+          <div class="card-top">
+            <span class="badge-pill">Antincendio</span>
+          </div>
+          <h3>Impianti antincendio</h3>
+          <p class="card-desc">Rivelazione fumi, reti idranti e manutenzione periodica per ambienti commerciali, artigianali e produttivi.</p>
+          <ul class="service-list">
+            <li><svg class="check-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4.5 10.5L8.2 14.2L15.5 6.2" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Rivelazione e allarme</span></li>
+            <li><svg class="check-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4.5 10.5L8.2 14.2L15.5 6.2" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Reti idranti e sprinkler</span></li>
+            <li><svg class="check-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4.5 10.5L8.2 14.2L15.5 6.2" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Verifiche periodiche</span></li>
+          </ul>
+          <a href="#contatti" data-service="Impianti antincendio" class="service-link">Richiedi informazioni <span aria-hidden="true">&rarr;</span></a>
+        </article>
+        <article class="service-card glass-panel">
+          <div class="media-box">
+            <img src="https://files.cdn-files-a.com/admin/system_photos_stock/800_6965e095ced92.jpg" alt="Manutenzione programmata" loading="lazy">
+          </div>
+          <div class="card-top">
+            <span class="badge-pill">Manutenzione</span>
+          </div>
+          <h3>Manutenzione programmata</h3>
+          <p class="card-desc">Contratti di manutenzione con verifiche pianificate e pronto intervento per ogni tipo di impianto.</p>
+          <ul class="service-list">
+            <li><svg class="check-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4.5 10.5L8.2 14.2L15.5 6.2" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Contratti annuali</span></li>
+            <li><svg class="check-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4.5 10.5L8.2 14.2L15.5 6.2" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Pronto intervento 24 ore</span></li>
+            <li><svg class="check-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4.5 10.5L8.2 14.2L15.5 6.2" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Report e verifiche a norma</span></li>
+          </ul>
+          <a href="#contatti" data-service="Manutenzione programmata" class="service-link">Richiedi informazioni <span aria-hidden="true">&rarr;</span></a>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lavori eseguiti -->
+    <section id="lavori" class="section-pad section-surface">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="kicker">Lavori eseguiti</p>
+            <h2 class="section-title">Cantieri conclusi, impianti in funzione.</h2>
+          </div>
+          <p class="section-sub">Impianti fotovoltaici con accumulo, quadri elettrici e locali tecnici realizzati dal nostro team. Clicca su una foto per vederla in grande.</p>
+        </div>
+
+        <div class="cards-3">
+        <article class="work-card glass-panel">
+          <button type="button" class="work-figure" data-work-image="https://files.cdn-files-a.com/uploads/12755165/normal_6b12d639a5857.jpg?ratio=3:4&amp;format=avif" data-work-alt="Pannelli fotovoltaici installati su un tetto in coppi con camino" data-work-caption="Impianto fotovoltaico su tetto a falda — Copertura in coppi · integrazione architettonica" aria-label="Ingrandisci la foto del lavoro: Impianto fotovoltaico su tetto a falda">
+            <img src="https://files.cdn-files-a.com/uploads/12755165/800_6b12d639a5857.jpg" alt="Pannelli fotovoltaici installati su un tetto in coppi con camino" loading="lazy">
+            <span class="zoom-chip" aria-hidden="true">Ingrandisci</span>
+          </button>
+          <div class="work-body">
+            <span class="badge-pill">Fotovoltaico</span>
+            <h3>Impianto fotovoltaico su tetto a falda</h3>
+            <p class="work-sub">Copertura in coppi · integrazione architettonica</p>
+            <p class="card-desc">Moduli allineati alla falda e canaline posate a regola d'arte, senza interrompere la continuità del tetto.</p>
+          </div>
+        </article>
+        <article class="work-card glass-panel">
+          <button type="button" class="work-figure" data-work-image="https://files.cdn-files-a.com/uploads/12755165/normal_6b12d63b07508.jpg?ratio=3:4&amp;format=avif" data-work-alt="Pannelli fotovoltaici e collettori solari termici sullo stesso tetto" data-work-caption="Fotovoltaico e solare termico integrati — Produzione elettrica e acqua calda sanitaria" aria-label="Ingrandisci la foto del lavoro: Fotovoltaico e solare termico integrati">
+            <img src="https://files.cdn-files-a.com/uploads/12755165/800_6b12d63b07508.jpg" alt="Pannelli fotovoltaici e collettori solari termici sullo stesso tetto" loading="lazy">
+            <span class="zoom-chip" aria-hidden="true">Ingrandisci</span>
+          </button>
+          <div class="work-body">
+            <span class="badge-pill">Fotovoltaico</span>
+            <h3>Fotovoltaico e solare termico integrati</h3>
+            <p class="work-sub">Produzione elettrica e acqua calda sanitaria</p>
+            <p class="card-desc">Un'unica copertura con due tecnologie: pannelli per l'energia elettrica e collettori per l'acqua calda.</p>
+          </div>
+        </article>
+        <article class="work-card glass-panel">
+          <button type="button" class="work-figure" data-work-image="https://files.cdn-files-a.com/uploads/12755165/normal_6b12d640bcc1f.jpg?ratio=16:9&amp;format=avif" data-work-alt="Campo fotovoltaico installato su copertura in lamiera rossa" data-work-caption="Impianto su copertura metallica — Fissaggio su lamiera grecata" aria-label="Ingrandisci la foto del lavoro: Impianto su copertura metallica">
+            <img src="https://files.cdn-files-a.com/uploads/12755165/800_6b12d640bcc1f.jpg" alt="Campo fotovoltaico installato su copertura in lamiera rossa" loading="lazy">
+            <span class="zoom-chip" aria-hidden="true">Ingrandisci</span>
+          </button>
+          <div class="work-body">
+            <span class="badge-pill">Fotovoltaico</span>
+            <h3>Impianto su copertura metallica</h3>
+            <p class="work-sub">Fissaggio su lamiera grecata</p>
+            <p class="card-desc">Staffaggi dedicati alla copertura esistente, con verifica dei carichi e tenuta delle infiltrazioni.</p>
+          </div>
+        </article>
+        <article class="work-card glass-panel">
+          <button type="button" class="work-figure" data-work-image="https://files.cdn-files-a.com/uploads/12755165/normal_6b12d63a521be.jpg?ratio=4:3&amp;format=avif" data-work-alt="Ampio campo fotovoltaico su copertura piana di un edificio" data-work-caption="Campo fotovoltaico su copertura piana — Strutture zavorrate · nessun foro in guaina" aria-label="Ingrandisci la foto del lavoro: Campo fotovoltaico su copertura piana">
+            <img src="https://files.cdn-files-a.com/uploads/12755165/800_6b12d63a521be.jpg" alt="Ampio campo fotovoltaico su copertura piana di un edificio" loading="lazy">
+            <span class="zoom-chip" aria-hidden="true">Ingrandisci</span>
+          </button>
+          <div class="work-body">
+            <span class="badge-pill">Fotovoltaico</span>
+            <h3>Campo fotovoltaico su copertura piana</h3>
+            <p class="work-sub">Strutture zavorrate · nessun foro in guaina</p>
+            <p class="card-desc">Moduli inclinati e zavorrati per sfruttare l'irraggiamento migliore senza compromettere il manto impermeabile.</p>
+          </div>
+        </article>
+        <article class="work-card glass-panel">
+          <button type="button" class="work-figure" data-work-image="https://files.cdn-files-a.com/uploads/12755165/normal_6b12d63d4ae0a.jpg?ratio=4:3&amp;format=avif" data-work-alt="Pannelli fotovoltaici disposti su un terrazzo con parapetto" data-work-caption="Impianto su terrazzo condominiale — Terrazzo · struttura zavorrata" aria-label="Ingrandisci la foto del lavoro: Impianto su terrazzo condominiale">
+            <img src="https://files.cdn-files-a.com/uploads/12755165/800_6b12d63d4ae0a.jpg" alt="Pannelli fotovoltaici disposti su un terrazzo con parapetto" loading="lazy">
+            <span class="zoom-chip" aria-hidden="true">Ingrandisci</span>
+          </button>
+          <div class="work-body">
+            <span class="badge-pill">Fotovoltaico</span>
+            <h3>Impianto su terrazzo condominiale</h3>
+            <p class="work-sub">Terrazzo · struttura zavorrata</p>
+            <p class="card-desc">Disposizione a file parallele per lasciare liberi i passaggi e garantire la manutenzione del tetto.</p>
+          </div>
+        </article>
+        <article class="work-card glass-panel">
+          <button type="button" class="work-figure" data-work-image="https://files.cdn-files-a.com/uploads/12755165/normal_6b12d63ddb5f4.jpg?ratio=4:3&amp;format=avif" data-work-alt="Pannelli fotovoltaici su terrazzo con locale tecnico e caldaie" data-work-caption="Impianto a servizio di un edificio — Copertura piana · locale tecnico dedicato" aria-label="Ingrandisci la foto del lavoro: Impianto a servizio di un edificio">
+            <img src="https://files.cdn-files-a.com/uploads/12755165/800_6b12d63ddb5f4.jpg" alt="Pannelli fotovoltaici su terrazzo con locale tecnico e caldaie" loading="lazy">
+            <span class="zoom-chip" aria-hidden="true">Ingrandisci</span>
+          </button>
+          <div class="work-body">
+            <span class="badge-pill">Fotovoltaico</span>
+            <h3>Impianto a servizio di un edificio</h3>
+            <p class="work-sub">Copertura piana · locale tecnico dedicato</p>
+            <p class="card-desc">Campo fotovoltaico collegato al locale tecnico, con inverter e accumulo protetti e ispezionabili.</p>
+          </div>
+        </article>
+        <article class="work-card glass-panel">
+          <button type="button" class="work-figure" data-work-image="https://files.cdn-files-a.com/uploads/12755165/normal_6b12d638217e2.jpg?ratio=9:16&amp;format=avif" data-work-alt="Pannelli fotovoltaici posati su un tetto a falda visto dall'alto" data-work-caption="Montaggio su tetto a falda — Ancoraggi strutturali sul manto esistente" aria-label="Ingrandisci la foto del lavoro: Montaggio su tetto a falda">
+            <img src="https://files.cdn-files-a.com/uploads/12755165/800_6b12d638217e2.jpg" alt="Pannelli fotovoltaici posati su un tetto a falda visto dall'alto" loading="lazy">
+            <span class="zoom-chip" aria-hidden="true">Ingrandisci</span>
+          </button>
+          <div class="work-body">
+            <span class="badge-pill">Fotovoltaico</span>
+            <h3>Montaggio su tetto a falda</h3>
+            <p class="work-sub">Ancoraggi strutturali sul manto esistente</p>
+            <p class="card-desc">Fissaggi meccanici e ancoraggi chimici calcolati sulla struttura portante dell'edificio.</p>
+          </div>
+        </article>
+        <article class="work-card glass-panel">
+          <button type="button" class="work-figure" data-work-image="https://files.cdn-files-a.com/uploads/12755165/normal_6b12d63fed114.jpg?ratio=3:4&amp;format=avif" data-work-alt="Impianto fotovoltaico residenziale installato su un tetto inclinato" data-work-caption="Impianto residenziale su tetto — Struttura inclinata su copertura in coppi" aria-label="Ingrandisci la foto del lavoro: Impianto residenziale su tetto">
+            <img src="https://files.cdn-files-a.com/uploads/12755165/800_6b12d63fed114.jpg" alt="Impianto fotovoltaico residenziale installato su un tetto inclinato" loading="lazy">
+            <span class="zoom-chip" aria-hidden="true">Ingrandisci</span>
+          </button>
+          <div class="work-body">
+            <span class="badge-pill">Fotovoltaico</span>
+            <h3>Impianto residenziale su tetto</h3>
+            <p class="work-sub">Struttura inclinata su copertura in coppi</p>
+            <p class="card-desc">Sistema di fissaggio continuo con verifica del serraggio dei moduli e delle canaline di cablaggio.</p>
+          </div>
+        </article>
+        <article class="work-card glass-panel">
+          <button type="button" class="work-figure" data-work-image="https://files.cdn-files-a.com/uploads/12755165/normal_6b12d63766c54.jpg?ratio=3:4&amp;format=avif" data-work-alt="Inverter fotovoltaico e batterie di accumulo montati a parete" data-work-caption="Inverter e batterie di accumulo — Quadro di interfaccia e protezioni" aria-label="Ingrandisci la foto del lavoro: Inverter e batterie di accumulo">
+            <img src="https://files.cdn-files-a.com/uploads/12755165/800_6b12d63766c54.jpg" alt="Inverter fotovoltaico e batterie di accumulo montati a parete" loading="lazy">
+            <span class="zoom-chip" aria-hidden="true">Ingrandisci</span>
+          </button>
+          <div class="work-body">
+            <span class="badge-pill">Accumulo</span>
+            <h3>Inverter e batterie di accumulo</h3>
+            <p class="work-sub">Quadro di interfaccia e protezioni</p>
+            <p class="card-desc">Inverter, quadro di interfaccia e batterie al litio raggruppati in un unico punto, con cavi protetti e identificati.</p>
+          </div>
+        </article>
+        <article class="work-card glass-panel">
+          <button type="button" class="work-figure" data-work-image="https://files.cdn-files-a.com/uploads/12755165/normal_6b12d63e891e9.jpg?ratio=4:3&amp;format=avif" data-work-alt="Locale tecnico con più inverter fotovoltaici e batteria a parete" data-work-caption="Locale tecnico con più inverter — Sistemi di monitoraggio integrati" aria-label="Ingrandisci la foto del lavoro: Locale tecnico con più inverter">
+            <img src="https://files.cdn-files-a.com/uploads/12755165/800_6b12d63e891e9.jpg" alt="Locale tecnico con più inverter fotovoltaici e batteria a parete" loading="lazy">
+            <span class="zoom-chip" aria-hidden="true">Ingrandisci</span>
+          </button>
+          <div class="work-body">
+            <span class="badge-pill">Accumulo</span>
+            <h3>Locale tecnico con più inverter</h3>
+            <p class="work-sub">Sistemi di monitoraggio integrati</p>
+            <p class="card-desc">Più inverter e sistemi di accumulo in cascata, con dissipazione delle batterie e monitoraggio da remoto.</p>
+          </div>
+        </article>
+        <article class="work-card glass-panel">
+          <button type="button" class="work-figure" data-work-image="https://files.cdn-files-a.com/uploads/12755165/normal_6b12d63f4f934.jpg?ratio=9:16&amp;format=avif" data-work-alt="Armadi con banchi di batterie di accumulo al litio" data-work-caption="Banchi batterie in cassetti — Accumulo al litio espandibile" aria-label="Ingrandisci la foto del lavoro: Banchi batterie in cassetti">
+            <img src="https://files.cdn-files-a.com/uploads/12755165/800_6b12d63f4f934.jpg" alt="Armadi con banchi di batterie di accumulo al litio" loading="lazy">
+            <span class="zoom-chip" aria-hidden="true">Ingrandisci</span>
+          </button>
+          <div class="work-body">
+            <span class="badge-pill">Accumulo</span>
+            <h3>Banchi batterie in cassetti</h3>
+            <p class="work-sub">Accumulo al litio espandibile</p>
+            <p class="card-desc">Batterie modulari montate in cassetti estraibili per facilitare sostituzione e manutenzione nel tempo.</p>
+          </div>
+        </article>
+        <article class="work-card glass-panel">
+          <button type="button" class="work-figure" data-work-image="https://files.cdn-files-a.com/uploads/12755165/normal_6b12d6420f5d0.jpg?ratio=4:3&amp;format=avif" data-work-alt="Quadro elettrico con protezioni e batteria di accumulo in un locale tecnico" data-work-caption="Quadro elettrico e protezioni — Dispositivo di interfaccia e scaricatori" aria-label="Ingrandisci la foto del lavoro: Quadro elettrico e protezioni">
+            <img src="https://files.cdn-files-a.com/uploads/12755165/800_6b12d6420f5d0.jpg" alt="Quadro elettrico con protezioni e batteria di accumulo in un locale tecnico" loading="lazy">
+            <span class="zoom-chip" aria-hidden="true">Ingrandisci</span>
+          </button>
+          <div class="work-body">
+            <span class="badge-pill">Elettrico</span>
+            <h3>Quadro elettrico e protezioni</h3>
+            <p class="work-sub">Dispositivo di interfaccia e scaricatori</p>
+            <p class="card-desc">Quadri protetti, etichettati e con scaricatori di sovratensione a valle dell'impianto fotovoltaico.</p>
+          </div>
+        </article>
+        </div>
+
+        <div class="cta-banner">
+          <p>Vuoi vedere un lavoro simile al tuo o parlare con chi lo ha realizzato? Fissiamo un sopralluogo senza impegno.</p>
+          <a href="#contatti" class="btn btn-primary">Raccontaci il tuo progetto</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Azienda -->
+    <section id="azienda" class="section-pad">
+      <div class="container split-grid">
+        <div>
+          <div class="arch-frame arch-medium">
+            <img src="https://files.cdn-files-a.com/admin/system_photos_stock/800_6af343f6c3d85.jpg" alt="Squadra di tecnici al lavoro su un impianto di riscaldamento" loading="lazy">
+          </div>
+        </div>
+        <div>
+          <p class="kicker">L'azienda</p>
+          <h2 class="section-title">Una nuova realtà che costruisce impianti che funzionano nel tempo.</h2>
+          <p class="card-desc">R.T.C. Impianti S.r.l. nasce come impresa artigiana e cresce fino a diventare un partner completo per l'impiantistica civile e industriale. Oggi seguiamo ogni fase: sopralluogo, progetto, installazione, collaudo e manutenzione.</p>
+          <p class="card-desc">Lavoriamo con un'équipe interna di tecnici qualificati, materiali di primaria scelta e una documentazione sempre completa: nessuna sorpresa, né in cantiere né in bolletta.</p>
+
+          <div class="details-grid">
+            <div class="quiet-detail">
+              <span>01</span>
+              <p>Squadra interna e abilitata: nessun lavoro affidato al caso, dalla prima posa al collaudo.</p>
+            </div>
+            <div class="quiet-detail">
+              <span>02</span>
+              <p>Un solo referente tecnico che conosce il tuo immobile e ne segue l'impianto nel tempo.</p>
+            </div>
+            <div class="quiet-detail">
+              <span>03</span>
+              <p>Soluzioni su misura, dimensionate sui consumi reali e non su un catalogo standard.</p>
+            </div>
+            <div class="quiet-detail">
+              <span>04</span>
+              <p>Documentazione completa: schemi, libretti e dichiarazioni sempre archiviati e disponibili.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Perche noi -->
+    <section id="perche" class="section-pad section-surface">
+      <div class="container">
+        <div class="split-grid split-grid-rev">
+          <div>
+            <p class="kicker">Perché scegliere R.T.C.</p>
+            <h2 class="section-title">Precisione in cantiere, chiarezza nel preventivo.</h2>
+
+            <div class="features-stack">
+              <div class="feature-row">
+                <div class="feature-badge">01</div>
+                <div>
+                  <h3>Conformità garantita</h3>
+                  <p>Ogni impianto viene collaudato e consegnato con dichiarazione di conformità e libretto di uso.</p>
+                </div>
+              </div>
+              <div class="feature-row">
+                <div class="feature-badge">02</div>
+                <div>
+                  <h3>Tecnici qualificati</h3>
+                  <p>Installatori e manutentori con abilitazione in regola e aggiornamento continuo sulle norme.</p>
+                </div>
+              </div>
+              <div class="feature-row">
+                <div class="feature-badge">03</div>
+                <div>
+                  <h3>Interventi rapidi</h3>
+                  <p>Pronto intervento per guasti e fermi impianto, con tempi di arrivo concordati in fase di contratto.</p>
+                </div>
+              </div>
+              <div class="feature-row">
+                <div class="feature-badge">04</div>
+                <div>
+                  <h3>Costi trasparenti</h3>
+                  <p>Preventivi dettagliati voce per voce: materiali, manodopera e tempi, senza supplementi a sorpresa.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="feature-photo">
+            <img src="https://files.cdn-files-a.com/uploads/12755165/800_un-6b12d4feec937.jpg" alt="Locale tecnico con impianti e quadri elettrici" loading="lazy">
+          </div>
+        </div>
+
+        <div class="stat-box">
+          <p class="stat-val">24 h</p>
+          <p class="stat-lbl">Tempo di pronto intervento</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Promozioni -->
+    <section id="promozioni" class="section-pad">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="kicker">Promozioni</p>
+            <h2 class="section-title">Conto Termico 3.0 e Fotovoltaico, a prezzo definito.</h2>
+          </div>
+          <p class="section-sub">Due offerte attive: climatizzatore Ariston con installazione inclusa e impianto fotovoltaico 6 kW con 10 kWh di accumulo, chiavi in mano. Clicca sulla locandina per leggerla in grande.</p>
+        </div>
+
+        <div class="promos-grid">
+        <article class="promo-card glass-panel">
+          <span class="badge-pill promo-pill">Conto Termico 3.0</span>
+          <h3>Ariston Alys Net 12.000 BTU</h3>
+          <p class="promo-price">€ 390,00 installazione inclusa</p>
+          <button type="button" class="promo-poster" data-work-image="https://files.cdn-files-a.com/uploads/12755165/normal_6b12d643de596.png?ratio=12:17&amp;format=avif" data-work-alt="Locandina promozione Conto Termico 3.0 con climatizzatore Ariston Alys Net 12.000 BTU a 390 euro" data-work-caption="Ariston Alys Net 12.000 BTU — € 390,00 installazione inclusa" aria-label="Ingrandisci la locandina: Ariston Alys Net 12.000 BTU">
+            <img src="https://files.cdn-files-a.com/uploads/12755165/800_6b12d643de596.png" alt="Locandina promozione Conto Termico 3.0 con climatizzatore Ariston Alys Net 12.000 BTU a 390 euro" loading="lazy">
+            <span class="zoom-chip" aria-hidden="true">Leggi in grande</span>
+          </button>
+          <p class="promo-note">Alta efficienza energetica e Wi-Fi integrato per il comfort di ogni stagione. Il costo può variare in funzione della classe climatica di zona; prezzo riferito a installazioni spalla-spalla.</p>
+          <div class="promo-action">
+            <a href="#contatti" data-service="Climatizzazione e ventilazione" class="btn btn-primary btn-block">Richiedi questa promozione</a>
+          </div>
+        </article>
+        <article class="promo-card glass-panel">
+          <span class="badge-pill promo-pill">Fotovoltaico</span>
+          <h3>Impianto 6 kW + 10 kWh di accumulo</h3>
+          <p class="promo-price">€ 7.900,00 chiavi in mano</p>
+          <button type="button" class="promo-poster" data-work-image="https://files.cdn-files-a.com/uploads/12755165/normal_6b12d642d7d7f.png?ratio=12:17&amp;format=avif" data-work-alt="Locandina promozione impianto fotovoltaico 6 kW con 10 kWh di accumulo a 7.900 euro" data-work-caption="Impianto 6 kW + 10 kWh di accumulo — € 7.900,00 chiavi in mano" aria-label="Ingrandisci la locandina: Impianto 6 kW + 10 kWh di accumulo">
+            <img src="https://files.cdn-files-a.com/uploads/12755165/800_6b12d642d7d7f.png" alt="Locandina promozione impianto fotovoltaico 6 kW con 10 kWh di accumulo a 7.900 euro" loading="lazy">
+            <span class="zoom-chip" aria-hidden="true">Leggi in grande</span>
+          </button>
+          <p class="promo-note">Energia pulita per un futuro migliore, con possibilità di detrazione fiscale al 50%. Preventivo personalizzato in base ai consumi annui e allo spazio disponibile.</p>
+          <div class="promo-action">
+            <a href="#contatti" data-service="Impianti fotovoltaici" class="btn btn-primary btn-block">Richiedi questa promozione</a>
+          </div>
+        </article>
+        </div>
+
+        <div class="cta-banner">
+          <p>Scegliendo una promozione, il modulo di contatto si compila già con il tipo di impianto giusto: ti rispondiamo entro un giorno lavorativo.</p>
+          <a href="mailto:rtcimpiantisrl@libero.it" class="btn btn-secondary">rtcimpiantisrl@libero.it</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Come lavoriamo -->
+    <section id="metodo" class="section-pad section-surface">
+      <div class="container">
+        <div style="max-width: 660px;">
+          <p class="kicker">Come lavoriamo</p>
+          <h2 class="section-title">Quattro passaggi, nessuna zona d'ombra.</h2>
+          <p class="card-desc">Un metodo collaudato che rende prevedibili tempi, costi e responsabilità, sia per una villetta sia per un capannone produttivo.</p>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card">
+            <span class="step-num">1</span>
+            <h3>Sopralluogo</h3>
+            <p>Veniamo sul posto, rileviamo gli spazi e ascoltiamo le esigenze reali dell'impianto. Senza impegno.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-num">2</span>
+            <h3>Progetto e preventivo</h3>
+            <p>Definiamo soluzione, materiali e tempi di esecuzione, con un preventivo dettagliato e leggibile.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-num">3</span>
+            <h3>Installazione e collaudo</h3>
+            <p>La squadra esegue i lavori riducendo i disagi e consegna l'impianto collaudato e certificato.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-num">4</span>
+            <h3>Manutenzione</h3>
+            <p>Verifiche programmate e pronto intervento per mantenere l'impianto efficiente e sicuro negli anni.</p>
+          </article>
+        </div>
+
+        <div class="cta-banner">
+          <p>Hai un impianto da realizzare, adeguare o mettere in manutenzione? Raccontaci cosa ti serve: ti rispondiamo entro un giorno lavorativo.</p>
+          <a href="#contatti" class="btn btn-primary">Parliamo del tuo impianto</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contatti -->
+    <section id="contatti" class="section-pad">
+      <div class="container contact-grid">
+        <div>
+          <p class="kicker">Contatti</p>
+          <h2 class="section-title">Richiedi un sopralluogo gratuito.</h2>
+          <p class="card-desc">Compila il modulo indicando il tipo di impianto: un nostro tecnico ti ricontatta per fissare il sopralluogo e preparare il preventivo.</p>
+
+          <div class="info-grid">
+            <div class="info-card">
+              <p class="info-label">Email</p>
+              <p class="info-val"><a href="mailto:rtcimpiantisrl@libero.it">rtcimpiantisrl@libero.it</a></p>
+            </div>
+            <div class="info-card">
+              <p class="info-label">WhatsApp</p>
+              <p class="info-val"><a href="https://wa.me/393208404582" target="_blank" rel="noopener">Scrivici su WhatsApp</a></p>
+            </div>
+            <div class="info-card">
+              <p class="info-label">Instagram</p>
+              <p class="info-val"><a href="https://www.instagram.com/RTCIMPIANTISRL/" target="_blank" rel="noopener">@rtcimpiantisrl</a></p>
+            </div>
+            <div class="info-card">
+              <p class="info-label">Sede operativa</p>
+              <p class="info-val">Via Francesco Terrachini 2A12, 92100 Agrigento (AG)</p>
+            </div>
+            <div class="info-card">
+              <p class="info-label">Partita IVA</p>
+              <p class="info-val">03182560841</p>
+            </div>
+            <div class="info-card">
+              <p class="info-label">Orari</p>
+              <p class="info-val">Lun &ndash; Ven 8:00 &ndash; 18:00 &middot; Sab su appuntamento</p>
+            </div>
+          </div>
+        </div>
+
+        <form id="contactForm" class="contact-form glass-panel" novalidate>
+          <div class="form-grid">
+            <div class="field">
+              <label for="contactName">Nome e cognome</label>
+              <input id="contactName" name="fullname" type="text" required autocomplete="name" class="input-ctrl" placeholder="Mario Rossi">
+            </div>
+            <div class="field">
+              <label for="contactPhone">Telefono</label>
+              <input id="contactPhone" name="phone" type="tel" required autocomplete="tel" class="input-ctrl" placeholder="+39 320 840 4582">
+            </div>
+            <div class="field span-2">
+              <label for="contactEmail">Email</label>
+              <input id="contactEmail" name="email" type="email" required autocomplete="email" class="input-ctrl" placeholder="nome@email.it">
+            </div>
+            <div class="field span-2">
+              <label for="contactService">Tipo di impianto</label>
+              <select id="contactService" name="service" class="select-ctrl">
+                <option value="Impianti elettrici">Impianti elettrici</option>
+                <option value="Impianti termoidraulici">Impianti termoidraulici</option>
+                <option value="Climatizzazione e ventilazione">Climatizzazione e ventilazione</option>
+                <option value="Impianti fotovoltaici">Impianti fotovoltaici</option>
+                <option value="Impianti antincendio">Impianti antincendio</option>
+                <option value="Manutenzione programmata">Manutenzione programmata</option>
+                <option value="Altro / più impianti">Altro / più impianti</option>
+              </select>
+            </div>
+            <div class="field span-2">
+              <label for="contactMessage">Messaggio</label>
+              <textarea id="contactMessage" name="message" required class="textarea-ctrl" placeholder="Descrivi brevemente l'intervento: dove si trova l'immobile e di cosa hai bisogno."></textarea>
+            </div>
+            <div class="field span-2">
+              <label for="contactPrivacy" class="checkbox-row">
+                <input id="contactPrivacy" name="privacy" type="checkbox" required>
+                <span>Acconsento al trattamento dei dati per essere ricontattato in merito alla mia richiesta.</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="form-submit">
+            <button type="submit" class="btn btn-primary btn-block">Invia richiesta</button>
+          </div>
+          <p class="form-status" id="contactStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#top" aria-label="R.T.C. Impianti S.r.l. — Home">
+          <img src="https://files.cdn-files-a.com/uploads/12755165/400_6b12d6bb888a9.jpg" alt="R.T.C. Impianti S.r.l." class="footer-logo" loading="lazy">
+        </a>
+        <p>Installazione e manutenzione di impianti elettrici, termoidraulici, di climatizzazione, fotovoltaici e antincendio per abitazioni, aziende e industria.</p>
+      </div>
+
       <div>
-        <div class="eyebrow">R.T.C. IMPIANTI S.R.L.</div>
-        <h1>Impianti e soluzioni per casa e attività</h1>
-        <p>Installazione e realizzazione di impianti elettrici, domotici, idraulici, termici e sistemi di sicurezza. Professionalità e attenzione alle esigenze del cliente.</p>
-        <a class="btn" href="#contatti">Richiedi informazioni</a>
-        <a class="btn" href="https://wa.me/393208404582">Contattaci su WhatsApp</a>
-      </div>
-    </div>
-  </section>
-
-  <section id="servizi">
-    <div class="wrap">
-      <div class="eyebrow">Cosa facciamo</div>
-      <h2>I nostri servizi</h2>
-      <p class="intro">Un unico interlocutore per diversi tipi di impianto: dalla progettazione degli interventi all'installazione, con soluzioni pensate in base agli ambienti e alle necessità.</p>
-      <div class="cards">
-        <article class="card"><h3>Impianti elettrici</h3><p>Realizzazione, adeguamento e manutenzione di impianti elettrici.</p></article>
-        <article class="card"><h3>Domotica</h3><p>Soluzioni per il controllo e la gestione intelligente degli ambienti.</p></article>
-        <article class="card"><h3>Impianti idraulici</h3><p>Installazione e interventi su impianti idraulici e sanitari.</p></article>
-        <article class="card"><h3>Impianti termici</h3><p>Soluzioni per riscaldamento e gestione del comfort termico.</p></article>
-        <article class="card"><h3>Sistemi di sicurezza</h3><p>Impianti e soluzioni per la sicurezza degli ambienti.</p></article>
-        <article class="card"><h3>Altri impianti</h3><p>Interventi e installazioni in base alle esigenze del cliente.</p></article>
-      </div>
-    </div>
-  </section>
-
-  <!-- PROMOZIONI: modifica liberamente il percorso in src="" -->
-  <section class="soft" id="promozioni">
-    <div class="wrap">
-      <div class="eyebrow">Opportunità</div>
-      <h2>Promozioni e incentivi</h2>
-      <p class="intro">Contattaci per valutare l'intervento più adatto e verificare requisiti, disponibilità e condizioni aggiornate delle eventuali agevolazioni.</p>
-      <div class="cards">
-        <article class="card promo">
-          <div class="tag">Incentivi</div>
-          <h3>Conto Termico 3.0</h3>
-          <p>Informazioni e supporto per valutare interventi di efficientamento energetico e verificare l'eventuale accesso agli incentivi, secondo le regole applicabili.</p>
-          <img class="promo-img" src="rtc-impianti-sito/promozione/Promo Conto Termico 3.0.png" alt="Locandina Conto Termico 3.0 R.T.C. Impianti S.r.l.">
-        </article>
-        <article class="card promo">
-          <div class="tag">Energia</div>
-          <h3>Promozione fotovoltaico</h3>
-          <p>Richiedi informazioni per una soluzione fotovoltaica adatta alle caratteristiche dell'immobile e ai tuoi consumi.</p>
-          <img class="promo-img" src="rtc-impianti-sito/promozione/Promo fotovoltaico (1).png" alt="Locandina Promozione Fotovoltaico R.T.C. Impianti S.r.l.">
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- LAVORI ESEGUITI: modifica liberamente i percorsi in src="" -->
-  <section id="lavori">
-    <div class="wrap">
-      <div class="eyebrow">La nostra esperienza</div>
-      <h2>Lavori eseguiti</h2>
-      <p class="intro">Una raccolta unica dei nostri interventi.</p>
-      <div class="gallery">
-        <div class="work"><img src="immagini/1.jpg" alt="Lavoro eseguito 1"></div>
-        <div class="work"><img src="immagini/2.jpg" alt="Lavoro eseguito 2"></div>
-        <div class="work"><img src="immagini/3.jpg" alt="Lavoro eseguito 3"></div>
-        <div class="work"><img src="immagini/4.jpg" alt="Lavoro eseguito 4"></div>
-        <div class="work"><img src="immagini/5.jpg" alt="Lavoro eseguito 5"></div>
-        <div class="work"><img src="immagini/6.jpg" alt="Lavoro eseguito 6"></div>
-        <div class="work"><img src="immagini/7.jpg" alt="Lavoro eseguito 7"></div>
-        <div class="work"><img src="immagini/8.jpg" alt="Lavoro eseguito 8"></div>
-        <div class="work"><img src="immagini/9.jpg" alt="Lavoro eseguito 9"></div>
-        <div class="work"><img src="immagini/10.jpg" alt="Lavoro eseguito 10"></div>
-        <div class="work"><img src="immagini/11.jpg" alt="Lavoro eseguito 11"></div>
-        <div class="work"><img src="immagini/12.jpg" alt="Lavoro eseguito 12"></div>
-        <div class="work"><img src="immagini/13.jpg" alt="Lavoro eseguito 13"></div>
-        <div class="work"><img src="immagini/14.jpg" alt="Lavoro eseguito 14"></div>
-        <div class="work"><img src="immagini/15.jpg" alt="Lavoro eseguito 15"></div>
-        <div class="work"><img src="immagini/16.jpg" alt="Lavoro eseguito 16"></div>
-        <div class="work"><img src="immagini/17.jpg" alt="Lavoro eseguito 17"></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="soft" id="contatti">
-    <div class="wrap">
-      <div class="eyebrow">Parliamone</div>
-      <h2>Contatta R.T.C. IMPIANTI S.R.L.</h2>
-      <p class="intro">Per informazioni, richieste e preventivi puoi contattarci direttamente.</p>
-      <div class="consult-box">
-        <div class="tag">Consulenza</div>
-        <h3>Richiedi un preventivo</h3>
-        <p>Parliamo del tuo progetto: contattaci per informazioni e per valutare insieme il lavoro da realizzare.</p>
-      </div>
-      <div class="contact-grid">
-        <div class="contact-box">
-          <h3>Recapiti</h3>
-          <p><strong>Telefono:</strong> <a href="tel:+393208404582">320 840 4582</a></p>
-          <p><strong>WhatsApp:</strong> <a href="https://wa.me/393208404582">Scrivici su WhatsApp</a></p>
-          <p><strong>Email:</strong> <a href="mailto:rtcimpiantisrl@libero.it">rtcimpiantisrl@libero.it</a></p>
+        <p class="footer-heading">Sezioni</p>
+        <div class="footer-links">
+          <a href="#servizi">Servizi</a>
+          <a href="#lavori">Lavori eseguiti</a>
+          <a href="#promozioni">Promozioni</a>
+          <a href="#azienda">Azienda</a>
+          <a href="#perche">Perché noi</a>
+          <a href="#metodo">Come lavoriamo</a>
+          <a href="#contatti">Contatti</a>
         </div>
-        <div class="contact-box">
-          <h3>Dove siamo</h3>
-          <p><strong>R.T.C. IMPIANTI S.R.L.</strong></p>
-          <p>92100 (AG) Agrigento - Via F.Terrachini 2a12</p>
-          <p><strong>Sito web:</strong> www.rtcimpiantisrl.com</p>
+      </div>
+
+      <div>
+        <p class="footer-heading">Contatti</p>
+        <div class="footer-links">
+          <span>Via Francesco Terrachini 2A12<br>92100 Agrigento (AG)</span>
+          <a href="mailto:rtcimpiantisrl@libero.it">rtcimpiantisrl@libero.it</a>
+          <a href="https://wa.me/393208404582" target="_blank" rel="noopener">Scrivici su WhatsApp</a>
+          <a href="https://www.instagram.com/RTCIMPIANTISRL/" target="_blank" rel="noopener">Instagram: @rtcimpiantisrl</a>
+          <span>P. IVA 03182560841</span>
+          <span>Lun &ndash; Ven 8:00 &ndash; 18:00</span>
         </div>
       </div>
     </div>
-  </section>
-</main>
 
-<footer>
-  <div class="wrap">© <span id="year"></span> R.T.C. IMPIANTI S.R.L. — Tutti i diritti riservati</div>
-</footer>
+    <div class="container footer-bottom">
+      <p>&copy; <span id="footerYear">2026</span> R.T.C. Impianti S.r.l. &mdash; Tutti i diritti riservati.</p>
+      <p>Impianti civili e industriali a regola d'arte.</p>
+    </div>
 
-<script>
-  document.getElementById("year").textContent = new Date().getFullYear();
-</script>
+    <a href="https://wa.me/393208404582" target="_blank" rel="noopener" class="wa-float" aria-label="Scrivici su WhatsApp">WhatsApp</a>
+  </footer>
+
+  <!-- Lightbox -->
+  <div id="workLightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Anteprima immagine" aria-hidden="true">
+    <button type="button" id="workLightboxClose" class="lightbox-close" aria-label="Chiudi l'anteprima">&times;</button>
+    <figure class="lightbox-figure">
+      <img id="workLightboxImage" src="" alt="">
+      <figcaption id="workLightboxCaption" class="lightbox-caption"></figcaption>
+    </figure>
+  </div>
+
+  <script>
+    (function () {
+      // Anno dinamico footer
+      const yearEl = document.getElementById("footerYear");
+      if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+      // Menu mobile
+      const navOpen = document.getElementById("navOpenButton");
+      const navClose = document.getElementById("navCloseButton");
+      const navOverlay = document.getElementById("navOverlay");
+      const closeLinks = document.querySelectorAll(".nav-close-link");
+
+      function setMenuOpen(open) {
+        if (!navOverlay) return;
+        navOverlay.classList.toggle("is-open", open);
+        navOverlay.setAttribute("aria-hidden", String(!open));
+        if (navOpen) navOpen.setAttribute("aria-expanded", String(open));
+        document.body.style.overflow = open ? "hidden" : "";
+      }
+
+      if (navOpen) navOpen.addEventListener("click", () => setMenuOpen(true));
+      if (navClose) navClose.addEventListener("click", () => setMenuOpen(false));
+      closeLinks.forEach((el) => el.addEventListener("click", () => setMenuOpen(false)));
+
+      // Selezione automatica servizio nel form contatti
+      const serviceSelect = document.getElementById("contactService");
+      document.querySelectorAll("[data-service]").forEach((link) => {
+        link.addEventListener("click", () => {
+          const svc = link.getAttribute("data-service");
+          if (serviceSelect && svc) {
+            const exists = Array.from(serviceSelect.options).some((opt) => opt.value === svc);
+            serviceSelect.value = exists ? svc : "Altro / più impianti";
+          }
+        });
+      });
+
+      // Lightbox lavori e promozioni
+      const lightbox = document.getElementById("workLightbox");
+      const lbImg = document.getElementById("workLightboxImage");
+      const lbCap = document.getElementById("workLightboxCaption");
+      const lbClose = document.getElementById("workLightboxClose");
+      let lastTrigger = null;
+
+      function openLightbox(src, alt, caption, trigger) {
+        if (!lightbox || !lbImg || !src) return;
+        lastTrigger = trigger || null;
+        lbImg.src = src;
+        lbImg.alt = alt || caption || "";
+        if (lbCap) lbCap.textContent = caption || alt || "";
+        lightbox.classList.add("is-open");
+        lightbox.setAttribute("aria-hidden", "false");
+        document.body.style.overflow = "hidden";
+        if (lbClose) lbClose.focus();
+      }
+
+      function closeLightbox() {
+        if (!lightbox || !lbImg) return;
+        lightbox.classList.remove("is-open");
+        lightbox.setAttribute("aria-hidden", "true");
+        lbImg.src = "";
+        document.body.style.overflow = "";
+        if (lastTrigger && typeof lastTrigger.focus === "function") {
+          lastTrigger.focus();
+        }
+      }
+
+      document.querySelectorAll("[data-work-image]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          openLightbox(
+            btn.getAttribute("data-work-image"),
+            btn.getAttribute("data-work-alt"),
+            btn.getAttribute("data-work-caption"),
+            btn
+          );
+        });
+      });
+
+      if (lbClose) lbClose.addEventListener("click", closeLightbox);
+      if (lightbox) {
+        lightbox.addEventListener("click", (e) => {
+          if (e.target === lightbox) closeLightbox();
+        });
+      }
+
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") {
+          closeLightbox();
+          setMenuOpen(false);
+        }
+      });
+
+      // Validazione e composizione richiesta form contatti
+      const form = document.getElementById("contactForm");
+      const statusEl = document.getElementById("contactStatus");
+
+      if (form && statusEl) {
+        form.addEventListener("submit", (e) => {
+          e.preventDefault();
+          statusEl.className = "form-status";
+
+          const fullname = (document.getElementById("contactName")?.value || "").trim();
+          const phone = (document.getElementById("contactPhone")?.value || "").trim();
+          const email = (document.getElementById("contactEmail")?.value || "").trim();
+          const service = (document.getElementById("contactService")?.value || "").trim();
+          const message = (document.getElementById("contactMessage")?.value || "").trim();
+          const privacy = Boolean(document.getElementById("contactPrivacy")?.checked);
+
+          if (!fullname || !phone || !email || !message) {
+            statusEl.textContent = "Compila tutti i campi obbligatori prima di inviare.";
+            statusEl.classList.add("is-error");
+            return;
+          }
+          if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+            statusEl.textContent = "Inserisci un indirizzo email valido.";
+            statusEl.classList.add("is-error");
+            return;
+          }
+          if (!privacy) {
+            statusEl.textContent = "Devi accettare l'informativa sul trattamento dei dati per proseguire.";
+            statusEl.classList.add("is-error");
+            return;
+          }
+
+          const subject = encodeURIComponent("Richiesta preventivo - " + service + " - " + fullname);
+          const body = encodeURIComponent(
+            "Nome e cognome: " + fullname + "\n" +
+            "Telefono: " + phone + "\n" +
+            "Email: " + email + "\n" +
+            "Tipo di impianto: " + service + "\n\n" +
+            "Messaggio:\n" + message
+          );
+
+          statusEl.textContent = "Richiesta pronta: apertura del client email in corso. In alternativa puoi scriverci direttamente su WhatsApp.";
+          statusEl.classList.add("is-success");
+          window.location.href = "mailto:rtcimpiantisrl@libero.it?subject=" + subject + "&body=" + body;
+        });
+      }
+    })();
+  </script>
 </body>
 </html>
