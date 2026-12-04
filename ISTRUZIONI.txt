@@ -1,0 +1,5 @@
+VERSIONE AGGIORNATA - LOGO INCORPORATO
+Il logo originale è inserito direttamente dentro index.html: non serve caricare cartelle o immagini separate.
+Per pubblicare, carica index.html e CNAME nel repository GitHub (nella cartella principale/root).
+Se hai già pubblicato una versione precedente, sostituisci index.html con questo nuovo file e attendi l'aggiornamento del sito.
+Conserva i record MX e TXT della posta Aruba/Libero quando configuri il dominio.
