@@ -42,8 +42,9 @@
 <body>
 <header>
   <div class="wrap nav">
+    <!-- LOGO: cambia src con il percorso del tuo logo -->
     <a class="brand" href="#inizio" aria-label="R.T.C. IMPIANTI">
-      <img id="logo-img" src="immagini/logo.png" alt="Logo R.T.C. IMPIANTI S.R.L.">
+      <img src="immagini/logo.png" alt="Logo R.T.C. IMPIANTI S.R.L.">
     </a>
     <nav aria-label="Navigazione principale">
       <a href="#servizi">Servizi</a>
@@ -76,111 +77,4 @@
         <article class="card"><h3>Impianti elettrici</h3><p>Realizzazione, adeguamento e manutenzione di impianti elettrici.</p></article>
         <article class="card"><h3>Domotica</h3><p>Soluzioni per il controllo e la gestione intelligente degli ambienti.</p></article>
         <article class="card"><h3>Impianti idraulici</h3><p>Installazione e interventi su impianti idraulici e sanitari.</p></article>
-        <article class="card"><h3>Impianti termici</h3><p>Soluzioni per riscaldamento e gestione del comfort termico.</p></article>
-        <article class="card"><h3>Sistemi di sicurezza</h3><p>Impianti e soluzioni per la sicurezza degli ambienti.</p></article>
-        <article class="card"><h3>Altri impianti</h3><p>Interventi e installazioni in base alle esigenze del cliente.</p></article>
-      </div>
-    </div>
-  </section>
-
-  <section class="soft" id="promozioni">
-    <div class="wrap">
-      <div class="eyebrow">Opportunità</div>
-      <h2>Promozioni e incentivi</h2>
-      <p class="intro">Contattaci per valutare l'intervento più adatto e verificare requisiti, disponibilità e condizioni aggiornate delle eventuali agevolazioni.</p>
-      <div class="cards">
-        <article class="card promo">
-          <div class="tag">Incentivi</div>
-          <h3>Conto Termico 3.0</h3>
-          <p>Informazioni e supporto per valutare interventi di efficientamento energetico e verificare l'eventuale accesso agli incentivi, secondo le regole applicabili.</p>
-          <img id="promo-conto-termico" class="promo-img" src="rtc-impianti-sito/promozione/Promo Conto Termico 3.0.png" alt="Locandina Conto Termico 3.0 R.T.C. Impianti S.r.l.">
-        </article>
-        <article class="card promo">
-          <div class="tag">Energia</div>
-          <h3>Promozione fotovoltaico</h3>
-          <p>Richiedi informazioni per una soluzione fotovoltaica adatta alle caratteristiche dell'immobile e ai tuoi consumi.</p>
-          <img id="promo-fotovoltaico" class="promo-img" src="rtc-impianti-sito/promozione/Promo fotovoltaico (1).png" alt="Locandina Promozione Fotovoltaico R.T.C. Impianti S.r.l.">
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section id="lavori">
-    <div class="wrap">
-      <div class="eyebrow">La nostra esperienza</div>
-      <h2>Lavori eseguiti</h2>
-      <p class="intro">Una raccolta unica dei nostri interventi.</p>
-      <div class="gallery" id="lavori-gallery"></div>
-    </div>
-  </section>
-
-  <section class="soft" id="contatti">
-    <div class="wrap">
-      <div class="eyebrow">Parliamone</div>
-      <h2>Contatta R.T.C. IMPIANTI S.R.L.</h2>
-      <p class="intro">Per informazioni, richieste e preventivi puoi contattarci direttamente.</p>
-      <div class="consult-box">
-        <div class="tag">Consulenza</div>
-        <h3>Richiedi un preventivo</h3>
-        <p>Parliamo del tuo progetto: contattaci per informazioni e per valutare insieme il lavoro da realizzare.</p>
-      </div>
-      <div class="contact-grid">
-        <div class="contact-box">
-          <h3>Recapiti</h3>
-          <p><strong>Telefono:</strong> <a href="tel:+393208404582">320 840 4582</a></p>
-          <p><strong>WhatsApp:</strong> <a href="https://wa.me/393208404582">Scrivici su WhatsApp</a></p>
-          <p><strong>Email:</strong> <a href="mailto:rtcimpiantisrl@libero.it">rtcimpiantisrl@libero.it</a></p>
-        </div>
-        <div class="contact-box">
-          <h3>Dove siamo</h3>
-          <p><strong>R.T.C. IMPIANTI S.R.L.</strong></p>
-          <p>92100 (AG) Agrigento - Via F.Terrachini 2a12</p>
-          <p><strong>Sito web:</strong> www.rtcimpiantisrl.com</p>
-        </div>
-      </div>
-    </div>
-  </section>
-</main>
-
-<footer>
-  <div class="wrap">© <span id="year"></span> R.T.C. IMPIANTI S.R.L. — Tutti i diritti riservati</div>
-</footer>
-
-<script>
-  // === CONFIGURAZIONE CARTELLE E FILE (MODIFICA QUI) ===
-  const CONFIG = {
-    cartellaLavori: "immagini",
-    estensioneLavori: "jpg",
-    numeroFotoLavori: 17,
-    promoContoTermico: "rtc-impianti-sito/promozione/Promo Conto Termico 3.0.png",
-    promoFotovoltaico: "rtc-impianti-sito/promozione/Promo fotovoltaico (1).png",
-    logo: "immagini/logo.png"
-  };
-
-  document.getElementById("year").textContent = new Date().getFullYear();
-
-  const logoEl = document.getElementById("logo-img");
-  if (logoEl && CONFIG.logo) logoEl.src = CONFIG.logo;
-
-  const p1 = document.getElementById("promo-conto-termico");
-  const p2 = document.getElementById("promo-fotovoltaico");
-  if (p1 && CONFIG.promoContoTermico) p1.src = CONFIG.promoContoTermico;
-  if (p2 && CONFIG.promoFotovoltaico) p2.src = CONFIG.promoFotovoltaico;
-
-  const gallery = document.getElementById("lavori-gallery");
-  if (gallery) {
-    const folder = CONFIG.cartellaLavori.replace(/\/+$/, "");
-    const ext = CONFIG.estensioneLavori.replace(/^\.+/, "");
-    for (let i = 1; i <= CONFIG.numeroFotoLavori; i++) {
-      const box = document.createElement("div");
-      box.className = "work";
-      const img = document.createElement("img");
-      img.src = `${folder}/${i}.${ext}`;
-      img.alt = `Lavoro eseguito ${i}`;
-      box.appendChild(img);
-      gallery.appendChild(box);
-    }
-  }
-</script>
-</body>
-</html>
+        <article class="card"><h3>Impianti termici</h3><p>Soluzioni
