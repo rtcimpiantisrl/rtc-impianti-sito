@@ -1556,15 +1556,15 @@
           </div>
         </div>
 
-        <form id="contactForm" class="contact-form glass-panel" novalidate>
+        <form id="contactForm" action="https://formspree.io/f/xnpvawje" method="POST" class="contact-form glass-panel" novalidate>
           <div class="form-grid">
             <div class="field">
               <label for="contactName">Nome e cognome</label>
-              <input id="contactName" name="fullname" type="text" required autocomplete="name" class="input-ctrl" placeholder="Mario Rossi">
+              <input id="contactName" name="nome" type="text" required autocomplete="name" class="input-ctrl" placeholder="Mario Rossi">
             </div>
             <div class="field">
               <label for="contactPhone">Telefono</label>
-              <input id="contactPhone" name="phone" type="tel" required autocomplete="tel" class="input-ctrl" placeholder="+39 320 840 4582">
+              <input id="contactPhone" name="telefono" type="tel" required autocomplete="tel" class="input-ctrl" placeholder="+39 320 840 4582">
             </div>
             <div class="field span-2">
               <label for="contactEmail">Email</label>
@@ -1572,7 +1572,7 @@
             </div>
             <div class="field span-2">
               <label for="contactService">Tipo di impianto</label>
-              <select id="contactService" name="service" class="select-ctrl">
+              <select id="contactService" name="impianto" class="select-ctrl">
                 <option value="Impianti elettrici">Impianti elettrici</option>
                 <option value="Impianti termoidraulici">Impianti termoidraulici</option>
                 <option value="Climatizzazione e ventilazione">Climatizzazione e ventilazione</option>
@@ -1584,7 +1584,7 @@
             </div>
             <div class="field span-2">
               <label for="contactMessage">Messaggio</label>
-              <textarea id="contactMessage" name="message" required class="textarea-ctrl" placeholder="Descrivi brevemente l'intervento: dove si trova l'immobile e di cosa hai bisogno."></textarea>
+              <textarea id="contactMessage" name="messaggio" required class="textarea-ctrl" placeholder="Descrivi brevemente l'intervento: dove si trova l'immobile e di cosa hai bisogno."></textarea>
             </div>
             <div class="field span-2">
               <label for="contactPrivacy" class="checkbox-row">
