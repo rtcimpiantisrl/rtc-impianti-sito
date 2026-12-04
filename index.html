@@ -1751,7 +1751,7 @@
       const statusEl = document.getElementById("contactStatus");
 
       if (form && statusEl) {
-        form.addEventListener("submit", (e) => {
+        form.addEventListener("submit", async (e) => {
           e.preventDefault();
           statusEl.className = "form-status";
 
@@ -1778,18 +1778,35 @@
             return;
           }
 
-          const subject = encodeURIComponent("Richiesta preventivo - " + service + " - " + fullname);
-          const body = encodeURIComponent(
-            "Nome e cognome: " + fullname + "\n" +
-            "Telefono: " + phone + "\n" +
-            "Email: " + email + "\n" +
-            "Tipo di impianto: " + service + "\n\n" +
-            "Messaggio:\n" + message
-          );
+          try {
+            const response = await fetch("https://formspree.io/f/xnpvawje", {
+              method: "POST",
+              headers: {
+                "Content-Type": "application/json",
+                "Accept": "application/json"
+              },
+              body: JSON.stringify({
+                nome: fullname,
+                telefono: phone,
+                email: email,
+                impianto: service,
+                messaggio: message,
+                _subject: "Richiesta preventivo - " + service + " - " + fullname
+              })
+            });
 
-          statusEl.textContent = "Richiesta pronta: apertura del client email in corso. In alternativa puoi scriverci direttamente su WhatsApp.";
-          statusEl.classList.add("is-success");
-          window.location.href = "mailto:rtcimpiantisrl@libero.it?subject=" + subject + "&body=" + body;
+            if (response.ok) {
+              statusEl.textContent = "Richiesta inviata con successo. Ti ricontatteremo al più presto.";
+              statusEl.classList.add("is-success");
+              form.reset();
+            } else {
+              statusEl.textContent = "Errore durante l'invio. Riprova o scrivici su WhatsApp.";
+              statusEl.classList.add("is-error");
+            }
+          } catch (err) {
+            statusEl.textContent = "Connessione non riuscita. Riprova tra qualche minuto.";
+            statusEl.classList.add("is-error");
+          }
         });
       }
     })();
